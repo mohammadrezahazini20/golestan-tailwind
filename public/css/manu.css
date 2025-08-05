@@ -1,0 +1,30 @@
+@import "./font.css";
+@import "animate.css";
+#menu-toggle {
+  display: none;
+}
+#menu-toggle:checked ~ #mobile-menu {
+  display: block;
+}
+.columns-break-inside {
+  break-inside: avoid-column;
+}
+.mega-menu {
+  display: none;
+}
+.svg-mega-menu:hover .mega-menu {
+  display: block;
+  top: 100%;
+}
+.mega-menu-1:hover .submenu-1 {
+  display: flex;
+}
+.megamenu-2:hover .submenu-2 {
+  display: flex;
+}
+.mega-menu-3:hover .submenu-3 {
+  display: flex;
+}
+.megamenu-4:hover .submenu-4 {
+  display: flex;
+}

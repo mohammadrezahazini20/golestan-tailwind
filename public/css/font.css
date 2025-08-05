@@ -1,0 +1,7 @@
+@font-face {
+    font-family: iransans;
+    src: url(../font/IRANSansLight.woff);
+}
+.iransans{
+    font-family: iransans;
+}

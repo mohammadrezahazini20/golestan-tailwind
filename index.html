@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>چای گلستان</title>
+  <link rel="stylesheet" href="./public/css/main.css">
+  <link rel="stylesheet" href="./public/css/manu.css">
+  <link rel="stylesheet" href="./public/animate.css/animate.min.css">
+</head>
+<!-- start project -->
+<!-- start body -->
+
+<body class="bg-[#E9E9E9] flex justify-center iransans">
+  <div class="container max-w-[1600px] h-auto bg-[#fffffff1] shadow-2xl">
+    <!-- قسمت بالابر -->
+    <div id="top"></div>
+    <!-- هدر -->
+    <header class="bg-neutral-800 shadow-md sticky w-full mx-auto top-0 z-50"
+      style="background-image: url(./public/images/header-2.png);">
+      <nav
+        class="container mx-auto flex items-center gap-y-5 relative justify-center flex-col  h-[181.5px] lg:h-[98.500px] lg:flex-row">
+        <!-- لوگو -->
+        <a href="#" class="lg:relative lg:top-[50px] lg:left-[20px]"><img src="./public/images/logo.png"
+            alt="لوگو سایت"></a>
+        <!-- منو موبایل -->
+        <label for="menu-toggle" class="md:hidden text-white cursor-pointer flex w-full justify-start pr-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </label>
+        <input type="checkbox" id="menu-toggle" class="hidden" />
+        <div id="mobile-menu"
+          class="lg:hidden block w-full h-auto mega-menu transform-3d absolute top-45 right-0 bg-[#2b2b2b]">
+          <ul>
+            <li class="px-[15px] py-[12px]"><a href="#" class="text-white IRANSansLight text-[16px] w-full">صفحه
+                اصلی</a>
+            </li>
+            <li class="px-[15px] py-[12px]"><a href="#"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full ">شرکت
+                گلستان</a></li>
+            <li class="px-[15px] py-[12px]"><a href="#"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full ">محصولات</a>
+            </li>
+            <li class="px-[15px] py-[12px]"><a href="#"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full ">وبلاگ</a>
+            </li>
+            <li class="px-[15px] py-[12px]"><a href="#"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full ">قرعه
+                کشی</a></li>
+            <li class="px-[15px] py-[12px]"><a href="#"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full">استخدام</a>
+            </li>
+            <li class="px-[15px] py-[12px]"><a href="#"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full">تماس
+                با
+                ما</a></li>
+            <li class="px-[15px] py-[12px]"><a href="./en.html"
+                class="text-[#afb2b4] hover:text-white text-shadow-lg IRANSansLight text-[16px] transition w-full">EN</a>
+            </li>
+          </ul>
+        </div>
+        <!-- منو کامپیوتر -->
+        <ul class="hidden w-[794.484px] md:flex text-[#AFB2B4] lg:relative lg:top-[10px] justify-center items-center">
+          <li class=""><a href="#"
+              class="px-[20px] py-[13px] text-[16px] text-[#ffffff] hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">صفحه
+              اصلی</a>
+          </li>
+          <li class="mega-menu-1"><a href="#"
+              class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">شرکت
+              گلستان</a>
+            <ul class="submenu-1 hidden justify-start items-start flex-col absolute w-[185px] h-auto bg-[#2c2c2c]">
+              <li class="w-130px h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>معرفی
+                  شرکت</a></li>
+              <li class="w-130px h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>تاریخچه گلستان</a></li>
+              <li class="w-130px h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>اخبار و اطلاعیه ها</a></li>
+              <li class="w-[185px] h-auto text-[15px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>مسئولیت های اجتماعی</a></li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>سازمان فروش</a></li>
+              <li class="w-130px h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>سازمان توزیع</a></li>
+              <li class="w-130px h-auto text-[16px] mt-4 mb-4 text-[#AFB2B4] hover:text-white transition ease-in-out"><a
+                  class="w-full px-[20px] py-[13px]" href='#'>برند ها</a></li>
+            </ul>
+          </li>
+          <li class="relative megamenu-2"><a href="#"
+              class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out  hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">محصولات</a>
+            <ul class="submenu-2 hidden justify-start items-start flex-col absolute w-[185px] h-auto bg-[#2c2c2c]">
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">چای</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">ناتس</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">ادویه و چاشنی</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">برنج</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">زعفران و زرشک</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">دمنوش</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">حبوبات و غلات</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">عصاره‌های گیاهی</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">قند و شکر</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">هاتی نودل</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">سایر محصولات</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 mb-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">گل کیس</a>
+              </li>
+            </ul>
+
+          </li>
+          <li class="mega-menu-3"><a href="#"
+              class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">وبلاگ</a>
+            <ul class="submenu-3 hidden justify-start items-start flex-col absolute w-[185px] h-auto bg-[#2c2c2c]">
+              <li class="w-[185px] h-auto text-[16px] mt-4 mb-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">مجله گلستان</a>
+              </li>
+            </ul>
+
+          </li>
+          <li><a href="#"
+              class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">قرعه
+              کشی</a></li>
+          <li><a href="#"
+              class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">استخدام</a>
+          </li>
+          <li class="relative megamenu-4"><a href="=#"
+              class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out hover:text-[#ffffff] after:lg:border-l-[1px] after:lg:border-[#686868] after:lg:h-[30px] after:lg:relative after:lg:right-5">تماس
+              با ما</a>
+            <ul class="submenu-4 hidden justify-start items-start flex-col absolute w-[185px] h-auto bg-[#2c2c2c]">
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">دفتر مرکزی</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">صدای مصرف کنندگان</a>
+              </li>
+              <li class="w-[185px] h-auto text-[16px] mt-4 mb-4 text-[#AFB2B4] hover:text-white transition ease-in-out">
+                <a class="w-full px-[20px] py-[13px]" href="#">ارتباط با مشتریان</a>
+              </li>
+            </ul>
+
+          </li>
+          <li><a href="#" class="px-[20px] py-[13px] text-[16px] transition-all ease-in-out hover:text-[#ffffff]">EN</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <!-- پایان هدر -->
+    <!-- شروع قسمت main -->
+    <main class="flex justify-start flex-col items-center">
+      <!-- اسلایدر اول سایت -->
+      <div
+        class="w-full flex flex-col justify-center items-center bg-[#E4E4E4] mx-auto max-w-full md:gap-44 md:flex-row">
+        <div class="pr-[45px] max-w-[480px]">
+          <h2 class="pb-[10px] pt-[20px] text-[30px] text-red-500">قرعه‌کشی مصرف‌کنندگان گلستان</h2>
+          <h3 class="text-[20px] text-[#575757f1] pb-[19px]">قرعه‌کشی دوره‌ای مصرف‌کنندگان چای گلستان</h3>
+          <p class="leading-[33px] text-[#747474f1] mb-[14px] animate__animated animate__fadeInDownBig">هر یک از
+            مصرف‌کنندگان محصولات چای و چای کیسه‌ای گلستان
+            می‌توانند با
+            ارسال کد قرعه‌کشی روی بسته به شماره 30007405 در قرعه کشی‌های دوره‌ای گلستان شرکت کنند. نگهداری از بسته‌بندی
+            محصول برای اهدای جایزه الزامی است.</p>
+          <button
+            class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 border-[#C8C8C8] rounded-[10px]"><a
+              href="#" class="px-4 py-2">اطلاعات بیشتر</a></button>
+        </div>
+        <div class="max-w-[615px]">
+          <img class="animate__animated animate__fadeInDownBig" src="./public/images/tea-pic1.png" alt="عکس چای گلستان">
+        </div>
+      </div>
+      <!-- خط -->
+      <div class="border-b-[0.5px] border-[#bebebe] mx-[10px] mt-4 mb-8 "></div>
+      <!-- توضیحات -->
+      <div class="w-full flex justify-center items-start pt-[20px]">
+        <div class="w-[700px] h-auto p-[10px] flex justify-start items-start flex-col animate__animated animate__fadeInRightBig">
+          <h2 class="text-red-500 text-[20px] font-bold p-[10px] ">معرفی گلستان</h2>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]">آنچه که امروز با نام مجموعه <span
+              class="text-red-500">گلستان</span> می‌شناسیم در سال 1329 بنیان نهاده شد. زمانی که شرکت گلستان فعالیت خود
+            را
+            با بسته‌بندی و توزیع چای پاکتی آغاز کرد. با گذر زمان و رشد اقتصاد کشور، نهال «گلستان» به تدریج تقویت شد و
+            شاخ و برگ گرفت. فعالیت‌های «گلستان» با تهیه، تولید و بسته‌بندی بهترین محصولات غذایی گسترش پیدا کرد. <span
+              class="text-red-500">گلستان</span>
+            پس از سال‌ها تلاش همچنان می‌کوشد تا به کمک تجربه‌های اندوخته شده در این سال‌ها کالاهایی قابل اعتماد و با
+            کیفیت تولید نماید.</p>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]">هدفمندی و برنامه‌ریزی موثر، ایمان و عزم راسخ برای
+            دستیابی به اهداف تعیین شده، به کار گیری همکاران مجرب و دلسوز، استفاده از روش های نوین بازاریابی و مشتری
+            محوری از جمله عوامل مهم در استراتژی <span class="text-red-500">شرکت گلستان</span> است.</p>
+          <h2 class="text-red-500 text-[20px] font-bold p-[10px]">محصولات گلستان</h2>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]"><span class="text-red-500">نام تجاری گلستان</span>
+            قدمتی به اندازه عمر شرکت گلستان
+            دارد. گلستان ممتازترین محصولات خود را با این نام تجاری عرضه می‌کند. مصرف‌کنندگان محصولات گلستان همواره از
+            این نام تجاری خاطره محصولاتی ممتاز و منحصر بفرد دارند و با اطمینان از نهایت کیفیت این نام تجاری حمایت
+            می‌کنند.</p>
+        </div>
+      </div>
+      <!-- قسمت زیر عکسی مخصوص دسکتاپ -->
+      <div class="hidden md:flex justify-center items-center my-[105px] h-auto flex-row mx-auto animate__animated animate__zoomIn">
+        <div class="w-[206px] h-[264px] p-[8px] flex flex-col justify-between items-center ">
+          <img src="./public/images/statistics-icon-4.png" alt="سرمایه انسانی">
+          <h2 class="text-[#696969]">مراکز فروش</h2>
+          <div class="w-full border-b-1 border-[#acabab]"></div>
+        </div>
+        <div class="w-[206px] h-[264px] p-[8px] flex flex-col justify-between items-center ">
+          <img src="./public/images/statistics-icon-3.png" alt="مراكز فروش">
+          <h2 class="text-[#696969]">مراکز فروش</h2>
+          <div class="w-full border-b-1 border-[#acabab]"></div>
+        </div>
+        <div class="w-[206px] h-[264px] p-[8px] flex flex-col justify-between items-center ">
+          <img src="./public/images/statistics-icon-2.png" alt="محصولات گلستان">
+          <h2 class="text-[#696969]">محصولات گلستان</h2>
+          <div class="w-full border-b-1 border-[#acabab]"></div>
+        </div>
+        <div class="w-[206px] h-[264px] p-[8px] flex flex-col justify-between items-center ">
+          <img src="./public/images/statistics-icon-1 (2).png" alt="سرمایه انسانی">
+          <h2 class="text-[#696969]">مشتریان گلستان</h2>
+          <div class="w-full border-b-1 border-[#acabab]"></div>
+        </div>
+      </div>
+      <!-- خط -->
+      <div class="border-b-[0.5px] border-[#bebebe] mx-[10px] mt-4 mb-8 "></div>
+      <!-- قسمت عکس با عنوان -->
+      <div class="w-full h-auto flex justify-center items-center">
+        <div class="flex flex-col max-h-[500px] justify-center items-center w-full h-auto">
+          <img src="./public/images/image2-new-1.png" alt="" class="object-cover w-full max-h-[500px]">
+          <div class="w-full h-[93px] bg-red-600 flex flex-col justify-center items-start gap-2 md:hidden">
+            <h2 class="text-[29px] text-white">برنج گلستان</h2>
+            <h3 class="text-[16px] text-white">معرفی محصول</h3>
+          </div>
+          <div class="hidden w-full md:flex h-[20px] relative justify-center items-center bg-[#E9D69F]">
+            <div
+              class="w-[289.672px] h-[97px] relative bottom-[38px] left-[20%] bg-red-600 justify-center items-start flex flex-col gap-2">
+              <h2 class="text-[29px] pt-[5px] pr-[20px] text-white">برنج گلستان</h2>
+              <h3 class="text-[16px] pr-[20px] text-white">معرفی محصول</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- خط -->
+      <div class="flex justify-center w-[98%] border-b-1 border-[#acabab] my-[50px]"></div>
+      <!-- توضیحات -->
+      <div class="w-full flex justify-center items-start">
+        <div class="w-[700px] h-auto pt-[0px] p-[10px] flex justify-start items-start flex-col">
+          <h2 class="text-red-500 text-[20px] font-bold p-[10px]">رکن اول غذای ایرانی</h2>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]">مرغوب‌ترین برنج دنیا، برنج ایران است و بهترین نوع
+            برنج ایرانی،‌ طارم و هاشمی. این برنج‌ها از بهترین شالیزارهای مازندران برداشت شده، پس از كنترل كیفیت در
+            آزمایشگاه‌های تخصصی گلستان وارد چرخه بسته‌بندی و در وزن‌های مختلف به بازار عرضه می‌شوند. عطر و طعم بی‌نظیر
+            برنج گلستان با هیچ برنج دیگری قابل مقایسه نیست. با گلستان،‌ كیفیت زندگی بالاتر از همیشه است چرا كه مشتریان
+            گلستان؛‌ لایق بهترین‌ها هستند.</p>
+          <div class="">
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">محصولات برنج</a></button>
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">آشپزخانه گلستان</a></button>
+          </div>
+        </div>
+      </div>
+      <!-- عکس با عنوان -->
+      <div class="w-full h-auto flex justify-center items-center mt-[90px]">
+        <div class="flex flex-col max-h-[500px] justify-center items-center w-full h-auto">
+          <img src="./public/images/image3-new.png" alt="" class="object-cover w-full max-h-[500px]">
+          <div class="w-full h-[93px] bg-red-600 flex flex-col justify-center items-start gap-2 md:hidden">
+            <h2 class="text-[29px] text-white">چای گلستان</h2>
+            <h3 class="text-[16px] text-white">معرفی محصول</h3>
+          </div>
+          <div class="hidden w-full md:flex h-[20px] relative justify-center items-center bg-[#E9D69F]">
+            <div
+              class="w-[289.672px] h-[97px] relative bottom-[38px] left-[20%] bg-red-600 justify-center items-start flex flex-col gap-2">
+              <h2 class="text-[29px] pt-[5px] pr-[20px] text-white">چای گلستان</h2>
+              <h3 class="text-[16px] pr-[20px] text-white">معرفی محصول</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- توضیحات -->
+      <div class="flex justify-center w-[98%] border-b-1 border-[#acabab] my-[50px]"></div>
+      <div class="w-full flex justify-center items-start">
+        <div class="w-[700px] h-auto pt-[0px] p-[10px] flex justify-start items-start flex-col">
+          <h2 class="text-red-500 text-[20px] font-bold p-[10px]">سابقه‌ای به قدمت یک عمر</h2>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]">چای تنها یك نوشیدنی گرم نیست.‌ یک گفتمان است؛‌
+            گرمابخش وجود و بهانه‌ای برای آغاز یك معاشرت دل‌چسب. بی‌دلیل نیست كه نام «محبوب‌ترین نوشیدنی دنیا» را با خود
+            یدک می‌كشد. نوشیدنش خستگی‌ها را فراری داده،‌ حس خوب آرامش را به همراه دارد.</p>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] mt-[40px] p-[10px]">برای مردمان ایران زمین نام گلستان با چای
+            پیوند خورده است؛‌ قدیمی‌ترین محصول مجموعه گلستان،‌ با مدرن‌ترین و بهداشتی‌ترین دستگاه‌های روز دنیا تهیه و
+            بسته‌بندی می‌شود. چیزی كه باعث شده مشتریانش یك عمر به نام گلستان اعتماد كنند، كیفیت، ‌عطر و طعم به یادماندنی
+            آن است.</p>
+          <button
+            class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 border-[#C8C8C8] rounded-[10px]"><a
+              href="#" class="px-4 py-2">محصولات چای</a></button>
+        </div>
+      </div>
+      <!-- عکس با عنوان -->
+      <div class="w-full h-auto flex justify-center items-center mt-[90px]">
+        <div class="flex flex-col max-h-[500px] justify-center items-center w-full h-auto">
+          <img src="./public/images/image4-new.png" alt="پسته گلستان" class="object-cover w-full max-h-[500px]">
+          <div class="w-full h-[93px] bg-red-600 flex flex-col justify-center items-start gap-2 md:hidden">
+            <h2 class="text-[29px] text-white">پسته گلستان</h2>
+            <h3 class="text-[16px] text-white">معرفی محصول</h3>
+          </div>
+          <div class="hidden w-full md:flex h-[20px] relative justify-center items-center bg-[#E9D69F]">
+            <div
+              class="w-[289.672px] h-[97px] relative bottom-[38px] left-[20%] bg-red-600 justify-center items-start flex flex-col gap-2">
+              <h2 class="text-[29px] pt-[5px] pr-[20px] text-white">پسته گلستان</h2>
+              <h3 class="text-[16px] pr-[20px] text-white">معرفی محصول</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- خط -->
+      <div class="flex justify-center w-[98%] border-b-1 border-[#acabab] my-[50px]"></div>
+      <!-- توضیحات -->
+      <div class="w-full flex justify-center items-start">
+        <div class="w-[700px] h-auto pt-[0px] p-[10px] flex justify-start items-start flex-col">
+          <h2 class="text-red-500 text-[20px] font-bold p-[10px]">سابقه‌ای به قدمت یک عمر</h2>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]">چای تنها یك نوشیدنی گرم نیست.‌ یک گفتمان است؛‌
+            گرمابخش وجود و بهانه‌ای برای آغاز یك معاشرت دل‌چسب. بی‌دلیل نیست كه نام «محبوب‌ترین نوشیدنی دنیا» را با خود
+            یدک می‌كشد. نوشیدنش خستگی‌ها را فراری داده،‌ حس خوب آرامش را به همراه دارد.</p>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] mt-[40px] p-[10px]">برای مردمان ایران زمین نام گلستان با چای
+            پیوند خورده است؛‌ قدیمی‌ترین محصول مجموعه گلستان،‌ با مدرن‌ترین و بهداشتی‌ترین دستگاه‌های روز دنیا تهیه و
+            بسته‌بندی می‌شود. چیزی كه باعث شده مشتریانش یك عمر به نام گلستان اعتماد كنند، كیفیت، ‌عطر و طعم به یادماندنی
+            آن است.</p>
+          <button
+            class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 border-[#C8C8C8] rounded-[10px] mb-[50px]"><a
+              href="#" class="px-4 py-2">محصولات چای</a></button>
+        </div>
+      </div>
+
+      <!-- اسلایدر های محصول -->
+      <div class="w-full h-[250px]">
+        <img class="w-full h-full object-cover" src="./public/images/recipe-baner-1.png" alt="عکس نامشخص">
+      </div>
+      <div class="w-full flex justify-center items-center mx-auto">
+        <h2 class="w-full text-[20px] text-red-500 font-bold py-[40px] pr-[30px] md:pr-[60px] xl:pr-[300px]">مجله گلستان
+        </h2>
+      </div>
+      <div class="w-full flex justify-center items-center h-auto bg-[#CDE4B0] py-[40px] gap-3 flex-wrap">
+        <div class="w-[318.656px] h-[602.109px] bg-white flex justify-start items-start flex-col shadow-2xl">
+          <div class="">
+            <img src="./public/images/recipe-pic2.png" alt="عکس ماکارونی سبزیجات">
+          </div>
+          <div class="p-[22px] flex flex-col justify-between h-full">
+            <h2 class="text-[20px] pt-[10px] text-red-500"><a href="#">ماکارونی با سبزیجات</a></h2>
+            <p class="text-[14px] leading-7 text-[#797979]">ابتدا ماکارانی‌ها را در ظرفی‌ به‌ همراه‌ آب‌، روغن‌ مایع‌ و
+              نمک‌ می‌ریزیم‌ تا کمی‌ بپزد. در این‌ حین‌
+              پیازها را خرد کرده‌ و روی‌ روغن‌ تفت‌ می‌دهیم‌ تا طلایی‌ شود…</p>
+            <button
+              class="py-2 bg-white text-[#525252] border hover:bg-red-500 hover:text-white transition-colors duration-300 w-34 border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">محصولات چای</a></button>
+          </div>
+
+        </div>
+        <div class="w-[318.656px] h-[602.109px] bg-white flex justify-start items-start flex-col shadow-2xl">
+          <div class="">
+            <img src="./public/images/recipe-pic2.png" alt="عکس ماکارونی سبزیجات">
+          </div>
+          <div class="p-[22px] flex flex-col justify-between h-full">
+            <h2 class="text-[20px] pt-[10px] text-red-500"><a href="#">ماکارونی با سبزیجات</a></h2>
+            <p class="text-[14px] leading-7 text-[#525252]">ابتدا ماکارانی‌ها را در ظرفی‌ به‌ همراه‌ آب‌، روغن‌ مایع‌ و
+              نمک‌ می‌ریزیم‌ تا کمی‌ بپزد. در این‌ حین‌
+              پیازها را خرد کرده‌ و روی‌ روغن‌ تفت‌ می‌دهیم‌ تا طلایی‌ شود…</p>
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 w-34 border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">محصولات چای</a></button>
+          </div>
+
+        </div>
+        <div class="hidden w-[318.656px] h-[602.109px] bg-white lg:flex justify-start items-start flex-col shadow-2xl">
+          <div class="">
+            <img src="./public/images/recipe-pic2.png" alt="عکس ماکارونی سبزیجات">
+          </div>
+          <div class="p-[22px] flex flex-col justify-between h-full">
+            <h2 class="text-[20px] pt-[10px] text-red-500"><a href="#">ماکارونی با سبزیجات</a></h2>
+            <p class="text-[14px] leading-7 text-[#525252]">ابتدا ماکارانی‌ها را در ظرفی‌ به‌ همراه‌ آب‌، روغن‌ مایع‌ و
+              نمک‌ می‌ریزیم‌ تا کمی‌ بپزد. در این‌ حین‌
+              پیازها را خرد کرده‌ و روی‌ روغن‌ تفت‌ می‌دهیم‌ تا طلایی‌ شود…</p>
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 w-34 border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">محصولات چای</a></button>
+          </div>
+        </div>
+      </div>
+      <!-- فیلم های آپارات پیوند شده به سایت -->
+      <div class="w-full h-auto my-[50px] flex justify-center items-center p-[5px] flex-wrap gap-4">
+        <div
+          class="w-[318px] h-[449.109px] flex flex-col justify-start items-start bg-[#FFFFFF] shadow-2xl border-[0.3px] border-[#d8d8d8]">
+          <div class="w-full h-auto mb-[21px]">
+            <style>
+              .h_iframe-aparat_embed_frame {
+                position: relative;
+              }
+
+              .h_iframe-aparat_embed_frame .ratio {
+                display: block;
+                width: 100%;
+                height: auto;
+              }
+
+              .h_iframe-aparat_embed_frame iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+              }
+            </style>
+            <div class="h_iframe-aparat_embed_frame"><span style="display: block;padding-top: 57%"></span><iframe
+                src="https://www.aparat.com/video/video/embed/videohash/cQ0yF/vt/frame" allowFullScreen="true"
+                webkitallowfullscreen="true" mozallowfullscreen="true"></iframe></div>
+          </div>
+          <div class="text-[17px] text-red-500 font-bold mb-[21px]">
+            <h2 class="pr-[20px]">سالاد نودل</h2>
+          </div>
+          <div class="text-[14px] px-[20px] text-[#6d6d6d] mb-[21px] leading-7">
+            <p>نودل هاتی کارا یك میان‌وعده‌ی مغذی، در هر موقعیتی كه باشید با كمی آب جوش و یك نودل هاتی‌كارا می‌توانید از
+              یك غذای سالم و خوشمزه لذت ببرید.</p>
+          </div>
+          <div class="pr-[20px]">
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white text-[15px] transition-colors duration-300  border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">ویدئو های بیشتر</a></button>
+          </div>
+        </div>
+        <div
+          class="w-[318px] h-[449.109px] flex flex-col justify-start items-start bg-[#FFFFFF] shadow-2xl border-[0.3px] border-[#d8d8d8]">
+          <div class="w-full h-auto mb-[21px]">
+            <style>
+              .h_iframe-aparat_embed_frame {
+                position: relative;
+              }
+
+              .h_iframe-aparat_embed_frame .ratio {
+                display: block;
+                width: 100%;
+                height: auto;
+              }
+
+              .h_iframe-aparat_embed_frame iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+              }
+            </style>
+            <div class="h_iframe-aparat_embed_frame"><span style="display: block;padding-top: 57%"></span><iframe
+                src="https://www.aparat.com/video/video/embed/videohash/u551866/vt/frame" allowFullScreen="true"
+                webkitallowfullscreen="true" mozallowfullscreen="true"></iframe></div>
+          </div>
+          <div class="text-[17px] text-red-500 font-bold mb-[21px]">
+            <h2 class="pr-[20px]">اینستاگرام هاتی نودل</h2>
+          </div>
+          <div class="text-[14px] px-[20px] text-[#6d6d6d] mb-[21px] leading-7">
+            <p>نودل‌های هاتی كارا را می‌توان جایگزین سالمی برای غذاهای فست‌فودی دانست. طعم عالی،‌ ارزش غذایی بالا و قیمت
+              مناسب از این محصول غذای سالم و كاملی ساخته است.</p>
+          </div>
+          <div class="pr-[20px]">
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white text-[15px] transition-colors duration-300  border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">ادامه مطلب</a></button>
+          </div>
+        </div>
+        <div
+          class="hidden w-[318px] h-[449.109px] lg:flex flex-col justify-start items-start bg-[#FFFFFF] shadow-2xl border-[0.3px] border-[#d8d8d8] ">
+          <div class="w-full h-auto mb-[21px]">
+            <style>
+              .h_iframe-aparat_embed_frame {
+                position: relative;
+              }
+
+              .h_iframe-aparat_embed_frame .ratio {
+                display: block;
+                width: 100%;
+                height: auto;
+              }
+
+              .h_iframe-aparat_embed_frame iframe {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+              }
+            </style>
+            <div class="h_iframe-aparat_embed_frame"><span style="display: block;padding-top: 57%"></span><iframe
+                src="https://www.aparat.com/video/video/embed/videohash/x4047ld/vt/frame" allowFullScreen="true"
+                webkitallowfullscreen="true" mozallowfullscreen="true"></iframe></div>
+          </div>
+          <div class="text-[17px] text-red-500 font-bold mb-[21px]">
+            <h2 class="pr-[20px]">برنج گلستان</h2>
+          </div>
+          <div class="text-[14px] px-[20px] text-[#6d6d6d] mb-[21px] leading-7">
+            <p>عطر و طعم بی‌نظیر برنج گلستان با هیچ برنج دیگری قابل مقایسه نیست. با گلستان،‌ كیفیت زندگی بالاتر از همیشه
+              است. چرا كه مشتریان گلستان؛‌ لایق بهترین ها هستند.</p>
+          </div>
+          <div class="pr-[20px]">
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white text-[15px] transition-colors duration-300  border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">مشاهده محصولات</a></button>
+          </div>
+        </div>
+      </div>
+      <!-- قسمت بیوگرافی ثابت -->
+      <div class="w-full h-[600px] bg-[#115153] flex justify-center items-center">
+        <div class="w-full h-auto flex flex-col justify-center items-center flex-wrap ">
+          <h2 class="text-[19px] text-white">مسئوليت‌های اجتماعی شركت گلستان</h2>
+          <div class="w-full border border-t-0 border-[#087c80] pt-[9px]"></div>
+          <div class="w-full flex justify-center items-center flex-row gap-x-[5px] pt-[10px] flex-wrap">
+            <p class="text-[30px] text-[#039ba0] order-2">Golestan</p>
+            <p class="text-[20px] text-[#07d1d8] order-1">Social Responsibility</p>
+          </div>
+          <p class="text-[#BCBEC0] text-[17px]">Mahdi Hospital</p>
+        </div>
+      </div>
+      <div class="w-full h-[22px] bg-[#e4d29d]"></div>
+      <div class="w-full">
+        <div class="w-full flex justify-center items-center relative">
+          <img src="./public/images/csr-pic1.jpg" class="absolute bottom-[-90px]" alt="مسئوليت‌های اجتماعی شركت گلستان">
+        </div>
+      </div>
+      <!-- خط -->
+      <div class="flex justify-center w-[98%] border-b-1 border-[#acabab] my-[30px]"></div>
+      <!-- توضیحات -->
+      <div class="w-full flex justify-center items-start mt-10 mb-[90px]">
+        <div class="w-[700px] h-auto pt-[0px] p-[10px] flex justify-start items-start flex-col">
+          <h2 class="text-red-500 text-[20px] font-bold p-[10px]">مسئوليت‌های اجتماعی گلستان</h2>
+          <p class="text-[16px] leading-10 text-[#7c7c7c] p-[10px]">كسب‌وكارها اجزای قدرتمند جامعه به شمار می‌آیند و
+            موفق‌ترین، قابل‌احترام‌ترین و مطلوب‌ترین كسب‌وكارها آنهایی هستند كه كاری فراتر از درآمدزایی ایجاد كنند؛‌
+            آنهایی كه آمده‌اند تا از تجربه و امکاناتشان برای حل مشكلات جامعه و محیط زندگی خود استفاده كنند.
+            <span class="text-red-500 font-bold">گلستان</span> در
+            فعالیت‌های‌ اجتماعی خود،‌ گسترده وسیعی از فعالیت‌های عام‌المنفعه را در دستوركار خود قرار داده است.</p>
+          <div class="">
+            <button
+              class="py-2 bg-white text-[#777777] border hover:bg-red-500 hover:text-white transition-colors duration-300 border-[#C8C8C8] rounded-[10px]"><a
+                href="#" class="px-4 py-2">اطلاعات بیشتر</a></button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- پایان main -->
+    <!-- شروع بخش فوتر -->
+    <footer class="flex justify-start flex-col items-center w-full h-auto">
+      <!-- آیکون شبکه اجتماعی -->
+      <div class="bg-[#e9e9e9] w-full h-auto flex justify-center items-center">
+        <div class="w-full h-auto py-5 flex flex-row justify-center items-center  flex-wrap">
+          <a href="#"><img src="./public/images/icon5-1.png" alt="فیسبوک"></a>
+          <a href="#"><img src="./public/images/icon4-1.png" alt="in"></a>
+          <a href="#"><img src="./public/images/icon3-1.png" alt="اینستاگرام"></a>
+          <a href="#"><img src="./public/images/icon2-1.png" alt="تلگرام"></a>
+          <a href="#"><img src="./public/images/icon1-1.png" alt="آپارات"></a>
+        </div>
+      </div>
+      <!-- نوار قرمز -->
+      <div class="w-full h-[25px] bg-[#ED1C24]"></div>
+      <!-- بخش فوتر -->
+      <div class="w-full h-auto flex flex-col justify-center items-center"
+        style="background-image: url(./public/images/header-2.png);">
+        <!-- چهار بخش اصلی فوتر -->
+        <div class="w-full md:max-w-[680px] h-auto flex flex-col md:flex-row justify-center items-center p-[10px]">
+          <!-- بخش اول -->
+          <div class="w-full h-[324px] flex-col justify-center items-start p-[10px] flex">
+            <div class="w-full flex justify-center items-center h-[90px] pb-[21px]">
+              <img src="./public/images/footer-icon1.png" alt="آیکون چایی">
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mb-[14px]"></div>
+            <div class="w-full h-auto flex justify-center items-center">
+              <h2 class="text-[16px] text-white">چای گلستان</h2>
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mt-[14px] mb-[21px] "></div>
+            <div class="w-full h-[140px] flex justify-center items-center">
+              <ul class="w-full h-full flex flex-col justify-center items-center">
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">چای
+                      ممتاز هندوستان​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">چای
+                      ممتاز ارل گری​​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">چای
+                      سيلان عطری​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">چای
+                      صبحانه گلستان​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">چای
+                      صبحانه گلستان​</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- بخش دوم -->
+          <div class="w-full h-[324px] flex-col justify-center items-start p-[10px] flex">
+            <div class="w-full flex justify-center items-center h-[90px] pb-[21px]">
+              <img src="./public/images/footer-icon4.png" alt="تی بگ گلستان">
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mb-[14px]"></div>
+            <div class="w-full h-auto flex justify-center items-center">
+              <h2 class="text-[16px] text-white">تی بگ</h2>
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mt-[14px] mb-[21px] "></div>
+            <div class="w-full h-[140px] flex justify-center items-center">
+              <ul class="w-full h-full flex flex-col justify-center items-center">
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">تی
+                      بگ بلک لاين​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">تی
+                      بگ ارل گری​​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">دمنوش
+                      نعناع​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">دمنوش
+                      بابونه</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">منوش
+                      چای سبز​</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- بخش سوم -->
+          <div class="w-full h-[324px] flex-col justify-center items-start p-[10px] flex">
+            <div class="w-full flex justify-center items-center h-[90px] pb-[21px]">
+              <img src="./public/images/footer-icon3.png" alt="ادویه">
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mb-[14px]"></div>
+            <div class="w-full h-auto flex justify-center items-center">
+              <h2 class="text-[16px] text-white">ادويه گلستان</h2>
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mt-[14px] mb-[21px] "></div>
+            <div class="w-full h-[140px] flex justify-center items-center">
+              <ul class="w-full h-full flex flex-col justify-center items-center">
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">زعفران
+                      ممتاز خراسان</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">ادویه
+                      کاری​​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">ادویه
+                      ماست و خیار​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">فلفل
+                      سياه خالص​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">زردچوبه
+                      ممتاز​</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- بخش چهارم -->
+          <div class="w-full h-[324px] flex-col justify-center items-start p-[10px] flex">
+            <div class="w-full flex justify-center items-center h-[90px] pb-[21px]">
+              <img src="./public/images/footer-icon2.png" alt="حبوبات">
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mb-[14px]"></div>
+            <div class="w-full h-auto flex justify-center items-center">
+              <h2 class="text-[16px] text-white">حبوبات گلستان</h2>
+            </div>
+            <div class="w-full border-t-[1px] border-[#828991] mt-[14px] mb-[21px] "></div>
+            <div class="w-full h-[140px] flex justify-center items-center">
+              <ul class="w-full h-full flex flex-col justify-center items-center">
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] ease-in-out text-[13px] hover:text-white hover:transition-all duration-300 ">لوبيا
+                      قرمز ممتاز​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start ">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] ease-in-out text-[13px] hover:text-white hover:transition-all duration-300 ">لوبيا
+                      چيتی گلستان​</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start ">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">عدس
+                      كانادايی</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start ">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">نخود
+                      زودپز كرمانشاه</span>
+                  </a>
+                </li>
+                <li class="w-full h-[28px] flex justify-center items-center md:justify-start">
+                  <a href="#">
+                    <span
+                      class="text-[#BCBEC0] text-[13px] hover:text-white hover:transition-all duration-300 ease-in-out">لوبيا
+                      سفيد گلستان</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- بخش معرفی -->
+        <div class="w-full h-[125px] flex flex-col justify-center items-center"
+          style="background-image: url(./public/img/header-back.png);">
+          <div class="w-full h-auto flex flex-col justify-center items-center pt-[10px]">
+            <span class="text-[#9F9F9F] text-[15px]">All Right Reserved Golestan Company 2022-2025</span>
+          </div>
+          <div class="w-full h-auto flex justify-center items-center pt-[3px]">
+            <span class="text-[#a3a3a3] text-[13px]">Design By: Golestan Studio</span>
+          </div>
+        </div>
+      </div>
+
+      <a class="fixed left-[20px] bottom-[20px] w-[40px] h-[40px] md:h-[50px] md:w-[50px] md:left-[30px] md:bottom-[30px] bg-[#3333338c] rounded-[5px] flex justify-center items-center"
+        href="#top">
+        <?xml version="1.0" encoding="utf-8"?>
+        <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+        <svg fill="white" width="800px" height="800px" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+          <path d="M264.8 604.7l61.8 61.8L512 481.1l185.4 185.4 61.8-61.8L512 357.5z" />
+        </svg>
+
+      </a>
+
+    </footer>
+  </div>
+</body>
+
+</html>
